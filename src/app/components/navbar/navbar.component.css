@@ -1,0 +1,65 @@
+.img-logo{
+    width: 150px;
+}
+
+a{
+    cursor: pointer;
+}
+
+.img-menu-hanburguer{
+    height: 50px;
+}
+
+.navbar-nav{
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-link{
+    color: black;
+    padding: 1px;
+    border-radius: 8px;
+    font-weight: 500;
+
+}
+
+.navbar-toggler,a {
+    border: none;
+    outline: none;
+    transition: .2s;
+
+
+    &:hover {
+        transform: translateY(-1px);
+        transition: .2s;
+
+    }
+
+    &:active {
+        transform: scale(0.9) translateY(1.5px);
+        box-shadow: 0 2px 2px rgba(0, 0, 0, 0.511);
+    }
+
+    &:focus{
+        box-shadow: none;
+        filter: 
+        drop-shadow(0 10px 16px rgba(11, 42, 82, .22))
+        drop-shadow(0 2px 6px rgba(11, 42, 82, .14))
+        drop-shadow(0 0 8px rgba(75, 183, 233, .18));
+    }
+
+}
+
+.nav-item a:focus-visible,
+.active{
+    padding: 4px 8px;
+    background: rgba(253, 240, 100, 0.4);
+    box-shadow: 0 8px 18px rgba(11, 42, 82, .10);
+    color: rgba(9, 0, 67, 0.922);
+    border: 1px solid rgba(11, 97, 196, 0.893);
+    border-radius: 8px;
+}
+
+.navbar-collapse {
+    flex-grow: 0;
+}
